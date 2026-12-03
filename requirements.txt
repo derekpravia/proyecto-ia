@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+chromadb
+google-genai
+python-dotenv
+pypdf
+python-multipart
+requests
